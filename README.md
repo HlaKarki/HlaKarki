@@ -2,7 +2,7 @@
 
 [hla.dev](https://hla.dev) | [LinkedIn](https://linkedin.com/in/hlahtun)
 
-Addicted to building personal software. Now trying to contribute more to the open source tools I use every day.
+My hobby is building personal software. Now trying to contribute more to the open source tools I use every day.
 
 #### Building
 
