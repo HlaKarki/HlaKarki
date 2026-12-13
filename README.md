@@ -14,5 +14,7 @@ Building personal software is currently my main hobby. Also trying to contribute
 
 #### Contributing
 
+- **[Raycast](https://github.com/raycast/extensions/pull/35004)**: Smaller GIPHY Clips previews for GIF Search, so 20 searches hold 0.7 GB of memory instead of 3.3 GB.
+- **[SwiftVM](https://github.com/swiftvm-app/swiftvm/pull/76)**: Keep windows on the desktop you move them to.
 - **[Cap](https://github.com/CapSoftware/Cap/pull/3635)**: Record ⌘⇧ shortcuts that use digits and symbols.
 - **[Raycast](https://github.com/raycast/extensions/pull/32804)**: GIPHY Stickers and an All Sources view for GIF Search.
